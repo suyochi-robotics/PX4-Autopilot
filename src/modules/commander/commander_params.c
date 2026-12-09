@@ -968,6 +968,65 @@ PARAM_DEFINE_INT32(COM_POS_LOW_ACT, 3);
  */
 PARAM_DEFINE_INT32(COM_ARMABLE, 1);
 
+
+/**
+ * Enable foldable arm arming safety
+ *
+ * When enabled, PX4 requires a fresh and valid safe PWM signal from the
+ * external foldable-arm controller before arming.
+ *
+ * The PWM input is received through AUX5 on CubeOrangePlus.
+ *
+ * @boolean
+ * @value 0 Disabled
+ * @value 1 Enabled
+ * @reboot_required true
+ * @group Commander
+ */
+PARAM_DEFINE_INT32(COM_ARM_FOLD_EN, 0);
+
+/**
+ * Foldable arm PWM timeout
+ *
+ * Maximum permitted age of the last PWM input sample. If no new PWM
+ * sample is received within this period, arming is denied.
+ *
+ * @unit s
+ * @min 0.1
+ * @max 2.0
+ * @decimal 2
+ * @increment 0.05
+ * @group Commander
+ */
+PARAM_DEFINE_FLOAT(COM_ARM_FOLD_T, 0.30f);
+
+/**
+ * Foldable arm safe pulse width
+ *
+ * PWM pulse width indicating that all four foldable arms are deployed.
+ *
+ * @unit us
+ * @min 800
+ * @max 2200
+ * @increment 1
+ * @group Commander
+ */
+PARAM_DEFINE_INT32(COM_ARM_FOLD_PW, 1500);
+
+/**
+ * Foldable arm safe pulse tolerance
+ *
+ * Allowed positive or negative deviation from each defined foldable-arm
+ * PWM code. Individual arm-state codes are separated by 40 microseconds,
+ * so this value must remain below 20 microseconds.
+ *
+ * @unit us
+ * @min 10
+ * @max 19
+ * @increment 1
+ * @group Commander
+ */
+PARAM_DEFINE_INT32(COM_ARM_FOLD_TOL, 15);
 /**
  * Minimum battery level for arming
  *
