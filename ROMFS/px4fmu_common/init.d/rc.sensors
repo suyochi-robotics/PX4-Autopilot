@@ -34,6 +34,12 @@ then
 	pwm_input start
 fi
 
+# Foldable arm arming safety input
+if param compare COM_ARM_FOLD_EN 1
+then
+	pwm_input start
+fi
+
 # Lidar-Lite on I2C
 if param compare -s SENS_EN_LL40LS 2
 then
