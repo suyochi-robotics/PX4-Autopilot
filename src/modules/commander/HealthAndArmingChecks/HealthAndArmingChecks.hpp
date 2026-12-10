@@ -67,6 +67,7 @@
 #include "checks/windCheck.hpp"
 #include "checks/geofenceCheck.hpp"
 #include "checks/flightTimeCheck.hpp"
+#include "checks/foldableArmCheck.hpp"
 #include "checks/missionCheck.hpp"
 #include "checks/rcAndDataLinkCheck.hpp"
 #include "checks/vtolCheck.hpp"
@@ -153,6 +154,7 @@ private:
 	WindChecks _wind_checks;
 	GeofenceChecks _geofence_checks;
 	FlightTimeChecks _flight_time_checks;
+	FoldableArmCheck _foldable_arm_check;
 	MissionChecks _mission_checks;
 	RcAndDataLinkChecks _rc_and_data_link_checks;
 	VtolChecks _vtol_checks;
@@ -195,6 +197,7 @@ private:
 		&_wind_checks,
 		&_geofence_checks, // must be after _home_position_checks
 		&_flight_time_checks,
+		&_foldable_arm_check,
 		&_rc_and_data_link_checks,
 		&_vtol_checks,
 	};

@@ -1462,6 +1462,7 @@ Mavlink::configure_streams_to_default(const char *configure_single_stream)
 		configure_stream_local("VIBRATION", 0.1f);
 		configure_stream_local("WIND_COV", 0.5f);
 		configure_stream_local("FLOW_SENSOR", 10.0f);
+		configure_stream_local("FOLDABLE_ARM_STATUS", 5.0f);
 
 #if !defined(CONSTRAINED_FLASH)
 		configure_stream_local("DEBUG", 1.0f);
@@ -1534,6 +1535,7 @@ Mavlink::configure_streams_to_default(const char *configure_single_stream)
 		configure_stream_local("VIBRATION", 0.5f);
 		configure_stream_local("WIND_COV", 10.0f);
 		configure_stream_local("FLOW_SENSOR", 10.0f);
+		configure_stream_local("FOLDABLE_ARM_STATUS", 5.0f);
 
 #if !defined(CONSTRAINED_FLASH)
 		configure_stream_local("DEBUG", 10.0f);
@@ -1601,6 +1603,7 @@ Mavlink::configure_streams_to_default(const char *configure_single_stream)
 		configure_stream_local("VIBRATION", 0.5f);
 		configure_stream_local("WIND_COV", 1.0f);
 		configure_stream_local("FLOW_SENSOR", 10.0f);
+		configure_stream_local("FOLDABLE_ARM_STATUS", 5.0f);
 
 #if !defined(CONSTRAINED_FLASH)
 		configure_stream_local("DEBUG", 1.0f);
@@ -1638,6 +1641,7 @@ Mavlink::configure_streams_to_default(const char *configure_single_stream)
 		configure_stream_local("VIBRATION", 0.5f);
 		configure_stream_local("WIND_COV", 2.0f);
 		configure_stream_local("FLOW_SENSOR", 5.0f);
+		configure_stream_local("FOLDABLE_ARM_STATUS", 5.0f);
 		break;
 
 	case MAVLINK_MODE_MAGIC:
@@ -1706,6 +1710,7 @@ Mavlink::configure_streams_to_default(const char *configure_single_stream)
 		configure_stream_local("VIBRATION", 2.5f);
 		configure_stream_local("WIND_COV", 10.0f);
 		configure_stream_local("FLOW_SENSOR", 5.0f);
+		configure_stream_local("FOLDABLE_ARM_STATUS", 5.0f);
 
 #if !defined(CONSTRAINED_FLASH)
 		configure_stream_local("DEBUG", 50.0f);
@@ -1795,6 +1800,7 @@ Mavlink::configure_streams_to_default(const char *configure_single_stream)
 		configure_stream_local("VIBRATION", 0.5f);
 		configure_stream_local("WIND_COV", 1.0f);
 		configure_stream_local("FLOW_SENSOR", 5.0f);
+		configure_stream_local("FOLDABLE_ARM_STATUS", 5.0f);
 
 #if !defined(CONSTRAINED_FLASH)
 		configure_stream_local("DEBUG", 1.0f);

@@ -47,6 +47,7 @@ px4_add_library(health_and_arming_checks
 	checks/estimatorCheck.cpp
 	checks/failureDetectorCheck.cpp
 	checks/flightTimeCheck.cpp
+	checks/foldableArmCheck.cpp
 	checks/geofenceCheck.cpp
 	checks/gyroCheck.cpp
 	checks/homePositionCheck.cpp
