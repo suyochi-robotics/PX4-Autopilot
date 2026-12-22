@@ -80,6 +80,7 @@
 #include "streams/FLIGHT_INFORMATION.hpp"
 #include "streams/GLOBAL_POSITION_SENSOR.hpp"
 #include "streams/FLOW_SENSOR_MAV.hpp"
+#include "streams/FOLDABLE_ARM_STATUS.hpp"
 #include "streams/GLOBAL_POSITION_INT.hpp"
 #if defined(MAVLINK_MSG_ID_GNSS_INTEGRITY)
 #include "streams/GNSS_INTEGRITY.hpp"
@@ -537,6 +538,9 @@ static const StreamListItem streams_list[] = {
 #if defined(FLOW_SENSOR_MAV_HPP)
 	create_stream_list_item<MavlinkStreamFlowSensor>(),
 #endif //FLOW_SENSOR_MAV_HPP
+#if defined(FOLDABLE_ARM_STATUS_HPP)
+	create_stream_list_item<MavlinkStreamFoldableArmStatus>(),
+#endif // FOLDABLE_ARM_STATUS_HPP
 };
 
 const char *get_stream_name(const uint16_t msg_id)

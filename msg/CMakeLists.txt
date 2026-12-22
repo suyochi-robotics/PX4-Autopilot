@@ -92,6 +92,7 @@ set(msg_files
 	FailsafeFlags.msg
 	FailureDetectorStatus.msg
 	FlightPhaseEstimation.msg
+	FoldableArmStatus.msg
 	SensorFlowSensor.msg
 	FollowTarget.msg
 	FollowTargetEstimator.msg
